@@ -1,0 +1,406 @@
+:root {
+    --bg: #f2f1ec;
+    --card: #f8f7f3;
+    --ink: #151410;
+    --muted: #66645d;
+    --line: #d6d3c9;
+    --rust: #a54e2c
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 1rem/1.65 Inter, system-ui, sans-serif
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.wrap {
+    max-width: 70rem;
+    margin: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem
+}
+
+h1,
+h2,
+h3,
+.logo,
+.stats b {
+    font-family: Newsreader, Georgia, serif;
+    font-weight: 500;
+    line-height: 1.08
+}
+
+em {
+    color: var(--rust);
+    font-weight: 400
+}
+
+.mono {
+    font-family: "JetBrains Mono", monospace;
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: var(--muted)
+}
+
+.bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line)
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: .8rem;
+    padding-bottom: .8rem
+}
+
+.logo {
+    font-size: 1.5rem
+}
+
+#menu {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem
+}
+
+#menuBtn {
+    display: none
+}
+
+.pill,
+#menuBtn,
+#tabs button {
+    display: inline-block;
+    border: 1px solid var(--line);
+    border-radius: 3rem;
+    padding: .65rem 1.3rem;
+    background: none;
+    color: inherit;
+    font: 500 .95rem Inter, sans-serif;
+    cursor: pointer;
+    overflow-wrap: anywhere
+}
+
+.pill.dark,
+#tabs button.on {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink)
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1.75rem
+}
+
+.status {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .5rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--line)
+}
+
+.status b {
+    color: var(--rust)
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: end;
+    padding-top: 5rem;
+    padding-bottom: 5rem
+}
+
+h1 {
+    font-size: clamp(3rem, 8vw, 6.25rem);
+    margin-bottom: 1.75rem
+}
+
+.hero p {
+    max-width: 36rem;
+    color: var(--muted)
+}
+
+.hero strong {
+    color: var(--ink)
+}
+
+.box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 1.75rem
+}
+
+.box h3 {
+    font-size: 1.6rem;
+    margin: 1rem 0 .75rem
+}
+
+aside a {
+    display: block;
+    padding: .85rem 0;
+    border-bottom: 1px solid var(--line)
+}
+
+.ticker {
+    overflow: hidden;
+    white-space: nowrap;
+    border-block: 1px solid var(--line);
+    padding: 1rem 0
+}
+
+.ticker div {
+    display: inline-block;
+    animation: move 30s linear infinite
+}
+
+@keyframes move {
+    to {
+        transform: translateX(-50%)
+    }
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr)
+}
+
+.stats div {
+    padding: 2.5rem 1.25rem;
+    border-bottom: 1px solid var(--line)
+}
+
+.stats b {
+    display: block;
+    font-size: 3.25rem
+}
+
+.sec {
+    padding-top: 5rem;
+    padding-bottom: 3rem
+}
+
+.label {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: .75rem;
+    margin-bottom: 2rem
+}
+
+.label i {
+    color: var(--rust);
+    font-style: normal;
+    margin-right: 1rem
+}
+
+h2 {
+    font-size: clamp(2.3rem, 6vw, 4rem);
+    margin-bottom: 2.5rem
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start
+}
+
+.poster {
+    background: var(--rust);
+    color: #fbf5ee;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    min-height: 30rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between
+}
+
+.poster .mono,
+.poster em {
+    color: inherit
+}
+
+.poster h3 {
+    font-size: clamp(3rem, 6vw, 4.75rem)
+}
+
+.title {
+    font-size: 2.3rem;
+    margin-bottom: 1rem
+}
+
+.list {
+    list-style: none;
+    margin: 1.5rem 0
+}
+
+.list li {
+    padding: .8rem 0;
+    border-bottom: 1px solid var(--line)
+}
+
+.list li::before {
+    content: "◆";
+    color: var(--rust);
+    margin-right: .75rem;
+    font-size: .7rem
+}
+
+.tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem
+}
+
+.box .tags {
+    margin-top: .5rem
+}
+
+.tags li {
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    padding: .4rem .9rem;
+    font-size: .9rem
+}
+
+#tabs {
+    margin: 0 0 1.25rem
+}
+
+#about p {
+    margin-bottom: 1.25rem
+}
+
+dl div {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .9rem 0;
+    border-bottom: 1px solid var(--line)
+}
+
+dt {
+    color: var(--muted)
+}
+
+dd {
+    text-align: right
+}
+
+.contact {
+    background: var(--ink);
+    color: #f2f1ec;
+    padding: 5rem 0 2rem;
+    margin-top: 3rem
+}
+
+.contact .label,
+.contact .pill {
+    border-color: #ffffff33
+}
+
+form {
+    display: grid;
+    gap: .8rem
+}
+
+input,
+textarea {
+    width: 100%;
+    background: #ffffff0d;
+    border: 1px solid #ffffff33;
+    border-radius: .7rem;
+    padding: .9rem 1rem;
+    color: inherit;
+    font: inherit
+}
+
+.pill.light {
+    background: #f2f1ec;
+    color: var(--ink)
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 4rem
+}
+
+:focus-visible {
+    outline: 3px solid var(--rust);
+    outline-offset: 2px
+}
+
+@media (max-width:52rem) {
+    .hero,
+    .two {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem
+    }
+    .hero {
+        padding-top: 3rem;
+        padding-bottom: 3rem
+    }
+    .stats {
+        grid-template-columns: 1fr 1fr
+    }
+    #menuBtn {
+        display: inline-block
+    }
+    #menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding-top: 1rem
+    }
+    #menu.open {
+        display: flex
+    }
+    .poster {
+        min-height: 22rem
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+    .ticker div {
+        animation: none
+    }
+}
