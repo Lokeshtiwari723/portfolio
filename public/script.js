@@ -20,7 +20,7 @@ $("ticker").textContent = $("ticker").textContent.repeat(4);
 
 // Stack tabs
 const stack = {
-  "AI & data": ["Python", "TensorFlow", "Whisper", "Ollama (Llama 3.2)", "NumPy", "Pandas"],
+  "AI & data": ["Python", "TensorFlow", "Whisper", "Groq (Llama)", "NumPy", "Pandas"],
   Backend: ["Django", "FastAPI", "Express.js", "MySQL", "Supabase"],
   Frontend: ["React.js", "JavaScript", "HTML", "CSS"],
   Tools: ["C++", "GitHub", "VS Code"],
