@@ -404,3 +404,9 @@ footer {
         animation: none
     }
 }
+.pill svg{width:1.05em;height:1.05em;vertical-align:-.17em;margin-right:.45rem}
+.pill.icon{padding:.65rem .85rem}
+.pill.icon svg{margin:0}
+.pill:hover{border-color:var(--ink)}
+
+@media (min-width:52.01rem){#menuBtn{display:none}}
